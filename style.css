@@ -1,0 +1,257 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+img{
+   max-width: 100%; 
+}
+
+/* header style */
+.header{
+    background-color: black;
+    color: #fff;
+    font-weight: 200;
+    font-size: 0.75em;
+}
+.header ul{
+    display: flex;
+    /* -webkit-box-pack: justify; */
+    justify-content: space-between;
+}
+.container{
+    width: 980px;
+    padding: 0% 10px;
+    margin:0 auto ;
+    /* background-color: blueviolet; */
+}
+.header .ethio ul li a{
+    text-decoration: none;
+    color: #fff;
+}
+.ethio{
+     /* background-color: rgb(7, 201, 143); */
+     padding: 14px 0 8px;
+     height: 25px;
+     opacity: 0 8;
+}
+.ethio ul img{
+    height: 18px;
+    /* display: block; */
+}
+.ethio ul{
+        list-style: none;    
+}
+.header.ethio ul li:hover{
+  opacity: 1;
+}
+/* footer style */
+.world{
+    display: flex; 
+    justify-content: space-between;
+    padding-bottom: 20px;
+    color: black;
+}
+.tt a{
+    text-decoration: none;
+    color: black;
+}
+.tt ul{
+    list-style: none;
+}
+.tt a:hover{
+    text-decoration: underline;
+}
+.service{
+    display: flex;
+}
+.music a{
+   text-decoration: none;
+ color: black;  
+}
+.music ul{
+    list-style: none;
+}
+.music a:hover{
+    text-decoration: underline;
+}
+.account a{
+   text-decoration: none;
+ color: black;  
+}
+.account ul{
+    list-style: none;
+}
+.account a:hover{
+    text-decoration: underline;
+}
+.beza{
+    padding-bottom: 15px;
+}
+.baba{
+width: 980px;
+margin: 0 auto;
+}
+.footer{
+    background-color: #f5f5f9;
+    color: #1d1d1f;
+    font: size 65px; 
+    padding-top: 20px;
+}
+.text{
+    padding-bottom: 20px;
+}
+.text a{
+text-decoration: none;
+color: black;
+font-weight: bold;
+}
+.text a:hover{
+    text-decoration: underline;
+    width: bolder;
+}
+hr{
+color: #866885;
+padding: 20px 0 20px 0;
+}
+/* mac style */
+.dollar{
+    background-color:#fafafa;
+    text-align: center;
+    padding: 25px;
+}
+.dollar ul{
+    list-style: none;
+}
+.model{
+    font-size: 20px; 
+}
+.product{
+    font-size: 56px;
+    font-weight: 700;
+}
+.description{
+    font-size: 30px;
+}
+.link {
+    padding: 15px 0;
+}
+.link li{
+    padding-right: 20px;
+     display: inline-block;
+    
+}
+.link li a{
+    color:rgb(6, 100, 163);
+     text-decoration: none;
+     font-size: 20px ;
+    
+}
+/* iphone11 pro */
+.iphone11{
+    background-image: url(../images/home/iphone11-pro-bg.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 580px;
+    padding: 65px 20px;
+    text-align: center;
+    color: #fff;
+}
+.box {
+font-size: 56px;
+font-weight: 700;
+
+}
+.camera{
+    font-size: 27px;
+}
+.price{
+    font-size: 20px;
+}
+.link ul a{
+    text-decoration: none;
+    font-size:20px ;
+    color: rgb(18, 121, 218);
+}
+.link ul a:hover{
+    color: #1d1d1f;
+}
+/*  iphone*/
+.iphone{
+    background-image: url(../images/home/iphone11-bg.jpg);
+    height: 580px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    padding: 65px 20px;
+}
+.kasa{
+    font-size: 56px;
+    font-weight: 700;
+}
+.lolo{
+    font-size: 30px;
+}
+.momo{
+    font-size: 20px;
+}
+.hoho ul{
+    list-style: none;
+    justify-content: center;
+    display: flex;
+}
+.hoho ul a{
+    text-decoration: none;
+    font-size: 20px;
+     color: rgb(10, 122, 212);
+}
+.hoho ul a:hover{
+color: #1d1d1f;
+}
+/* watch stye */
+.watch{
+    padding: 65px 40px;
+}
+.lklk{
+    display: flex;
+    /* justify-content: space-between; */
+}
+.left{
+    /* background-color: aqua; */
+    background-image: url(../images/home/watch-series-5.jpg);
+    background-position: center;
+    /* background-repeat: no-repeat; */
+    /* background-size: cover; */
+    height: 580px;
+    text-align: center;
+    width: 50%;
+    margin: 1% 0.5% 0% 1%;
+    padding-top: 54px;
+    font-size: 25PX;
+}
+.right{
+   background-image: url(../images/home/apple-card.jpg);
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+    text-align: center;
+    width: 50%;
+    margin: 1% 0.5% 0% 1%;
+    padding-top: 54px;
+    height: 580px;
+    font-size: 25px;
+
+}
+.left ul a{
+    text-decoration: none;
+}
+.lklk ul{
+    list-style: none;
+}
+.right a{
+    text-decoration: none;
+    color: rgb(5, 80, 194);
+    /* display: flex; */
+    /* justify-content: space-between; */
+}
